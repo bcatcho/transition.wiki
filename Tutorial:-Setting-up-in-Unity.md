@@ -90,7 +90,7 @@ public class UnityMachineController : MachineController<UnityContext>
 
 Back in Unity create a new Game Object and drag the `MachineManager` script on to it. It should look something like this:
 
-[[https://github.com/username/repository/blob/master/wiki/images/tutorial_unitysetup_00.png|alt=tutorial_unitysetup_00]]
+[[https://github.com/username/repository/blob/master/wiki/images/tutorial_unitysetup_01.png|alt=tutorial_unitysetup_01]]
 
 # 4. Create an Agent
 For this tutorial we will make an Agent class that will be powered by a Machine. The class has a couple of functions:
